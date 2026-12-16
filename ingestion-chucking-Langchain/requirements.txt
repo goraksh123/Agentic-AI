@@ -1,0 +1,14 @@
+langchain-core
+langchain-text-splitters
+langchain-chroma
+langchain-ollama
+chromadb
+
+pypdf
+python-docx
+openpyxl
+python-pptx
+beautifulsoup4
+
+filelock
+python-dotenv
